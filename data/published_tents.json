@@ -966,5 +966,27 @@
     "fan_cfm": 270,
     "dli_12": 39.7,
     "date": "2026-12-02"
+  },
+  {
+    "setup_name": "Spider Farmer App",
+    "slug": "spider-farmer-app-cfm-ppfd-dli-calculator",
+    "title": "Spider Farmer App CFM Fan, LED Wattage, PPFD/DLI & Cost Calculator (2026)",
+    "description": "Calculate exact inline exhaust fan CFM (165–270 CFM w/ carbon filter), LED wattage (610W), DLI (39.7–59.6 mol/d), and power bill ($58.72/mo) for Spider Farmer App.",
+    "led_watts": 610,
+    "duct_in": 6,
+    "fan_cfm": 270,
+    "dli_12": 39.7,
+    "date": "2026-12-08"
+  },
+  {
+    "setup_name": "Mars Hydro Coupon Code",
+    "slug": "mars-hydro-coupon-code-cfm-ppfd-dli-calculator",
+    "title": "Mars Hydro Coupon Code CFM Fan, LED Wattage, PPFD/DLI & Cost Calculator (2026)",
+    "description": "Calculate exact inline exhaust fan CFM (165–270 CFM w/ carbon filter), LED wattage (610W), DLI (39.7–59.6 mol/d), and power bill ($58.72/mo) for Mars Hydro Coupon Code.",
+    "led_watts": 610,
+    "duct_in": 6,
+    "fan_cfm": 270,
+    "dli_12": 39.7,
+    "date": "2026-12-08"
   }
 ]

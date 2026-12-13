@@ -988,5 +988,16 @@
     "fan_cfm": 270,
     "dli_12": 39.7,
     "date": "2026-12-08"
+  },
+  {
+    "setup_name": "Spider Farmer Se7000",
+    "slug": "spider-farmer-se7000-cfm-ppfd-dli-calculator",
+    "title": "Spider Farmer Se7000 CFM Fan, LED Wattage, PPFD/DLI & Cost Calculator (2026)",
+    "description": "Calculate exact inline exhaust fan CFM with carbon filter, true LED wattage, PPFD to DLI, and monthly electricity cost for Spider Farmer Se7000.",
+    "led_watts": 610,
+    "duct_in": 6,
+    "fan_cfm": 270,
+    "dli_12": 39.7,
+    "date": "2026-12-13"
   }
 ]

@@ -999,5 +999,16 @@
     "fan_cfm": 270,
     "dli_12": 39.7,
     "date": "2026-12-13"
+  },
+  {
+    "setup_name": "4X2 Grow Tent",
+    "slug": "4x2-grow-tent-cfm-ppfd-dli-calculator",
+    "title": "4X2 Grow Tent CFM Fan, LED Wattage, PPFD/DLI & Cost Calculator (2026)",
+    "description": "Calculate exact inline exhaust fan CFM with carbon filter, true LED wattage, PPFD to DLI, and monthly electricity cost for 4X2 Grow Tent.",
+    "led_watts": 300,
+    "duct_in": 4,
+    "fan_cfm": 195,
+    "dli_12": 39.7,
+    "date": "2026-12-20"
   }
 ]

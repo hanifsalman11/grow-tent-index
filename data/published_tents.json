@@ -1010,5 +1010,16 @@
     "fan_cfm": 195,
     "dli_12": 39.7,
     "date": "2026-12-20"
+  },
+  {
+    "setup_name": "Ac Infinity Cloudline S10",
+    "slug": "ac-infinity-cloudline-s10-cfm-ppfd-dli-calculator",
+    "title": "Ac Infinity Cloudline S10 CFM Fan, LED Wattage, PPFD/DLI & Cost Calculator (2026)",
+    "description": "Calculate exact inline exhaust fan CFM (165–270 CFM w/ carbon filter), LED wattage (610W), DLI (39.7–59.6 mol/d), and power bill ($58.72/mo) for Ac Infinity Cloudline S10.",
+    "led_watts": 610,
+    "duct_in": 6,
+    "fan_cfm": 270,
+    "dli_12": 39.7,
+    "date": "2026-12-29"
   }
 ]
